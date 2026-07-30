@@ -255,7 +255,7 @@ class GR00TPolicy:
     
     def __init__(self, host="localhost", port=5555, show_images=False, robot_type="widowx", action_horizon=1):
         # from service import ExternalRobotInferenceClient
-        # from gr00t.eval.service import ExternalRobotInferenceClient
+        # from gr00t.eval.open_loop_eval import ExternalRobotInferenceClient
         # import from local path
         
         # NOTE: We can ensure the `service.py` is in consistent as the one in Isaac-GR00T repo. THis can be done
